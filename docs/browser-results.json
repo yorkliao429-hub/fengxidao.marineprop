@@ -1,0 +1,54 @@
+{
+  "scope": "Desktop Chromium emulating mobile touch, offline context, exact packaged JS/CSS and image inlined for test; no original URL loading or storage persistence test; not Android runtime or APK",
+  "chromium": "144.0.7559.96",
+  "results": [
+    {
+      "viewport": "320x568",
+      "status": "PASS",
+      "offline": true,
+      "external_requests": 0,
+      "page_errors": 0,
+      "tested": "inline source loading, bounds, touch drag, two-touch pinch, harbor and anchor, layers, messages, details, simulated navigation, save UI, back handler"
+    },
+    {
+      "viewport": "360x640",
+      "status": "PASS",
+      "offline": true,
+      "external_requests": 0,
+      "page_errors": 0,
+      "tested": "inline source loading, bounds, touch drag, two-touch pinch, harbor and anchor, layers, messages, details, simulated navigation, save UI, back handler"
+    },
+    {
+      "viewport": "390x844",
+      "status": "PASS",
+      "offline": true,
+      "external_requests": 0,
+      "page_errors": 0,
+      "tested": "inline source loading, bounds, touch drag, two-touch pinch, harbor and anchor, layers, messages, details, simulated navigation, save UI, back handler"
+    },
+    {
+      "viewport": "430x932",
+      "status": "PASS",
+      "offline": true,
+      "external_requests": 0,
+      "page_errors": 0,
+      "tested": "inline source loading, bounds, touch drag, two-touch pinch, harbor and anchor, layers, messages, details, simulated navigation, save UI, back handler"
+    },
+    {
+      "viewport": "800x360",
+      "status": "PASS",
+      "offline": true,
+      "external_requests": 0,
+      "page_errors": 0,
+      "tested": "inline source loading, bounds, touch drag, two-touch pinch, harbor and anchor, layers, messages, details, simulated navigation, save UI, back handler"
+    },
+    {
+      "viewport": "768x1024",
+      "status": "PASS",
+      "offline": true,
+      "external_requests": 0,
+      "page_errors": 0,
+      "tested": "inline source loading, bounds, touch drag, two-touch pinch, harbor and anchor, layers, messages, details, simulated navigation, save UI, back handler"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "appId": "com.fengxidao.marineprop",
+  "appName": "航海导航",
+  "webDir": "www",
+  "server": {
+    "hostname": "localhost",
+    "androidScheme": "https",
+    "cleartext": false,
+    "errorPath": "unsupported.html"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#f7f8fa",
+    "adjustMarginsForEdgeToEdge": "auto",
+    "minWebViewVersion": 90,
+    "webContentsDebuggingEnabled": false
+  }
+}

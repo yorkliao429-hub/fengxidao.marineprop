@@ -1,0 +1,12 @@
+import {fileURLToPath} from 'node:url';
+import path from 'node:path';
+import fs from 'node:fs';
+import {execFileSync,spawnSync} from 'node:child_process';
+const root=fileURLToPath(new URL('../',import.meta.url));
+const android=path.join(root,'android');
+execFileSync(process.execPath,[path.join(root,'scripts','prepare-android.mjs')],{cwd:root,stdio:'inherit'});
+if(!process.env.ANDROID_HOME&&!process.env.ANDROID_SDK_ROOT&&!fs.existsSync(path.join(android,'local.properties')))throw new Error('Set ANDROID_HOME or configure android/local.properties in Android Studio.');
+const result=process.platform==='win32'?spawnSync('cmd.exe',['/d','/s','/c','gradlew.bat --no-daemon :app:assembleDebug'],{cwd:android,stdio:'inherit'}):spawnSync('./gradlew',['--no-daemon',':app:assembleDebug'],{cwd:android,stdio:'inherit'});
+if(result.error)throw result.error;if(result.status!==0)process.exit(result.status||1);
+const src=path.join(android,'app/build/outputs/apk/debug/app-debug.apk');if(!fs.existsSync(src))throw new Error('Expected APK was not generated');
+fs.mkdirSync(path.join(root,'dist'),{recursive:true});fs.copyFileSync(src,path.join(root,'dist','fengxidao-debug.apk'));console.log('APK: dist/fengxidao-debug.apk');

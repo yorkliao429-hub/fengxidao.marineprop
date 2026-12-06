@@ -1,0 +1,15 @@
+{
+  "source": "风息岛_航海路线_交互道具_V1.2.html",
+  "source_sha256": "6f9dfffb2810edb2747b5a02de051664c9ca0bd918144418f84000c998018ebb",
+  "chart_sha256": "6bddfe0e5195d976f9689c5cccd660e1dd181b1c973c69d5ff62440841e14fbb",
+  "chart_pixels": [
+    4000,
+    4400
+  ],
+  "soundings": 17642,
+  "waypoints_including_endpoints": 8,
+  "distance_nm": 13.3,
+  "speed_kn": 6.0,
+  "eta": "02:13",
+  "note": "Original V1.2 chart, geometry and route preserved; fictional, not for navigation."
+}
